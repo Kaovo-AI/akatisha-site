@@ -1,0 +1,16 @@
+# WHAT: extends the org-wide shared gitleaks ruleset (tech-center #10624
+#       org rollout). No per-repo allowlist entries needed -- the initial
+#       full-history baseline scan (both default and extended-ruleset
+#       runs) found zero leaks in this repo.
+# WHY [extend] points at an absolute machine path, not a local file: this
+#       is the single shared-base SSOT every onboarded repo extends from,
+#       so CI and any local git-hook guard resolve to the exact same
+#       ruleset instead of independently-maintained copies. See
+#       tech-center repo's own .gitleaks.toml / deploy/secret-scanning/
+#       README.md for the full design.
+# CAVEAT: the path below only resolves on a machine where
+#       deploy/git-hooks/scripts/install.sh has been run (self-hosted CI
+#       runners in the Kaovo-AI pool already have it provisioned).
+
+[extend]
+path = "/home/ubuntu/.local/share/tech-center-git-hooks/shared-gitleaks-base.toml"
