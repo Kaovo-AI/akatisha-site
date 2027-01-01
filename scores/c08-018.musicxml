@@ -1,0 +1,1913 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <identification>
+    <encoding>
+      <software>denigma 4.0.0</software>
+      <encoding-date>2026-12-12</encoding-date>
+      <supports type="no" element="accidental" />
+      <supports type="yes" element="beam" />
+      <supports type="no" element="stem" />
+      <software>https://github.com/webern/mx version=93f3e996c076</software>
+    </encoding>
+    <miscellaneous>
+      <miscellaneous-field name="original-creation-date">2002-07-27</miscellaneous-field>
+      <miscellaneous-field name="denigma-name">denigma</miscellaneous-field>
+      <miscellaneous-field name="denigma-version">4.0.0</miscellaneous-field>
+      <miscellaneous-field name="denigma-commit">dd10001a4e15-dirty</miscellaneous-field>
+      <miscellaneous-field name="source-format">mus</miscellaneous-field>
+      <miscellaneous-field name="source-filename">18.口占聽蟬　﹝五言絕句﹞【蔡肇祺】.mus</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>7.23194444</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1545.36585366</page-height>
+      <page-width>1194.14634146</page-width>
+      <page-margins type="both">
+        <left-margin>56.09756098</left-margin>
+        <right-margin>56.09756098</right-margin>
+        <top-margin>70.24390244</top-margin>
+        <bottom-margin>70.24390244</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <system-layout>
+      <system-margins>
+        <left-margin>0</left-margin>
+        <right-margin>0</right-margin>
+      </system-margins>
+      <system-distance>160</system-distance>
+      <top-system-distance>255.6097561</top-system-distance>
+    </system-layout>
+    <appearance>
+      <line-width type="stem">0.95703125</line-width>
+      <line-width type="beam">5.0390625</line-width>
+      <line-width type="staff">0.95703125</line-width>
+      <line-width type="light barline">0.95703125</line-width>
+      <line-width type="heavy barline">5.0390625</line-width>
+      <line-width type="leger">0.95703125</line-width>
+      <line-width type="bracket">0.95703125</line-width>
+      <line-width type="ending">0.95703125</line-width>
+      <line-width type="dashes">0.95703125</line-width>
+      <line-width type="extend">0.95703125</line-width>
+      <line-width type="octave shift">0.95703125</line-width>
+      <line-width type="pedal">0.95703125</line-width>
+      <line-width type="wedge">0.95703125</line-width>
+      <line-width type="enclosure">0.95703125</line-width>
+      <line-width type="tuplet bracket">0.95703125</line-width>
+      <note-size type="grace">50</note-size>
+      <note-size type="cue">50</note-size>
+      <distance type="hyphen">60</distance>
+      <distance type="beam">7.5</distance>
+    </appearance>
+    <music-font font-family="Maestro, engraved" font-style="normal" font-size="20.5" font-weight="normal" />
+    <word-font font-family="Times New Roman, text" font-style="normal" font-size="10.25" font-weight="normal" />
+    <lyric-font font-family="Times New Roman, text" font-style="normal" font-size="15.375" font-weight="bold" />
+  </defaults>
+  <credit page="1">
+    <credit-words justify="center" default-x="595.6097561" default-y="1475.12195122" font-family="細明體, text" font-style="normal" font-size="30" font-weight="bold" halign="center" valign="top">口 占 聽 蟬</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words justify="right" default-x="1138.04878049" default-y="1419.02439024" font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold" halign="right" valign="top">蔡肇祺  詩
+蔡肇祺  曲</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words justify="left" default-x="1138.04878049" default-y="70.24390244" font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold" halign="right" valign="bottom">我</credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="5" font-weight="bold"> </credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold">最</credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="4" font-weight="bold"> </credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold">喜</credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="4" font-weight="bold"> </credit-words>
+    <credit-words font-family="新細明體, text" font-style="normal" font-size="14" font-weight="bold">愛</credit-words>
+    <credit-words font-family="新細明體, text" font-style="normal" font-size="11" font-weight="bold"> </credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold">的</credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="6" font-weight="bold"> </credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold">我</credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="8" font-weight="bold"> </credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold">的</credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="6" font-weight="bold"> </credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold">詩</credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="8" font-weight="bold"> </credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold">歌
+</credit-words>
+    <credit-words font-family="Times New Roman, text" font-style="normal" font-size="12" font-weight="normal">18/33支歌  P. 61/233
+2006/01/05  林武慶 輸入  </credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words justify="center" default-x="56.09756098" default-y="222.92682927" font-family="Times New Roman, text" font-style="normal" font-size="14" font-weight="bold" halign="left" valign="bottom">(公元1991年8月21日20時17分)</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words justify="left" default-x="597.07317073" default-y="52.68292683" font-family="Times New Roman, text" font-style="normal" font-size="12" font-weight="normal" halign="center" valign="bottom">1/1</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name />
+      <group>score</group>
+      <score-instrument id="P1-I1">
+        <instrument-name>Grand Piano</instrument-name>
+      </score-instrument>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1" implicit="yes" id="P1.m1">
+      <print page-number="1">
+        <measure-numbering system="also-top" multiple-rest-always="no" multiple-rest-range="no">system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>8</divisions>
+        <key>
+          <fifths>-4</fifths>
+          <mode>major</mode>
+        </key>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="14.52083333" font-weight="normal" halign="left">口</words>
+          <words xml:space="preserve" justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="8.54166667" font-weight="normal" halign="left"> </words>
+          <words justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="14.52083333" font-weight="normal" halign="left">占</words>
+          <words xml:space="preserve" justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="5.125" font-weight="normal" halign="left"> </words>
+          <words justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="14.52083333" font-weight="normal" halign="left">聽</words>
+          <words xml:space="preserve" justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="5.125" font-weight="normal" halign="left"> </words>
+          <words justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="14.52083333" font-weight="normal" halign="left">蟬</words>
+          <words justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="10.25" font-weight="normal" halign="left">
+</words>
+          <words justify="left" default-x="-155" default-y="109.58333333" font-family="Times New Roman, text" font-style="normal" font-size="15.375" font-weight="normal" halign="left">A調  4/4</words>
+        </direction-type>
+        <staff>1</staff>
+      </direction>
+      <note id="ev1n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>聽</text>
+        </lyric>
+        <lyric number="2" name="verse" relative-x="10">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="11.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev2n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text>蟬</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev3n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev4n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev5n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev6n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>年</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+      </note>
+      <note id="ev7n1">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+      </note>
+      <note id="ev8n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>復</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+      </note>
+      <note id="ev9n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev10n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>年</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev11">
+        <rest />
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="2" id="P1.m2">
+      <note id="ev12n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <lyric number="1" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>年</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev13n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="1" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>年</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev14n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <lyric number="1" name="verse" relative-x="-2.5">
+          <syllabic>single</syllabic>
+          <text>倍</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev15">
+        <rest />
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+      </note>
+      <note id="ev16n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
+        <lyric number="1" name="verse" relative-x="-0.83333333">
+          <syllabic>single</syllabic>
+          <text>相</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev17n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>憐</text>
+        </lyric>
+        <lyric number="2" name="verse" relative-x="5">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="6.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev18n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <beam number="3">backward hook</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev19">
+        <rest />
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+      </note>
+      <note id="ev20n1">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="0.41666667">
+          <syllabic>single</syllabic>
+          <text>只</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+      </note>
+      <note id="ev21n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+      </note>
+      <note id="ev22n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="5">
+          <syllabic>single</syllabic>
+          <text>是</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev23n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations>
+          <tied type="stop" />
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev24">
+        <rest />
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="3" id="P1.m3">
+      <print new-system="yes" />
+      <note id="ev25n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="0.41666667">
+          <syllabic>single</syllabic>
+          <text>蟬</text>
+        </lyric>
+        <lyric number="2" name="verse" relative-x="10">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="11.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev26n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">end</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev27n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev28n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text>更</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev29n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev30n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>換</text>
+        </lyric>
+        <lyric number="2" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev31n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations>
+          <tied type="stop" />
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev32">
+        <rest />
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <measure number="4" id="P1.m4">
+      <note id="ev33n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="3.75">
+          <syllabic>single</syllabic>
+          <text>人</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev34n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+      </note>
+      <note id="ev35n1">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>還</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+      </note>
+      <note id="ev36n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+      </note>
+      <note id="ev37n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="0.41666667">
+          <syllabic>single</syllabic>
+          <text>在</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+      </note>
+      <note id="ev38n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev39n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev40n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev41n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1" name="verse" relative-x="5">
+          <syllabic>single</syllabic>
+          <text>世</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev42n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations>
+          <tied type="start" />
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>間</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="5" id="P1.m5">
+      <print new-system="yes" />
+      <note id="ev43n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations>
+          <tied type="stop" />
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev44">
+        <rest />
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note id="ev45n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>聽</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev46n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev47n1">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>蟬</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev48n1">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations>
+          <tied type="stop" />
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev49">
+        <rest />
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="6" id="P1.m6">
+      <note id="ev50n1">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>年</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev51n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="2" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="2.5">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev52n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev53">
+        <rest />
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+      </note>
+      <note id="ev54n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>復</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev55n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev56n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev57n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1" name="verse" relative-x="-0.41666667">
+          <syllabic>single</syllabic>
+          <text>年</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev58">
+        <rest />
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <measure number="7" id="P1.m7">
+      <print new-system="yes" />
+      <note id="ev59n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <lyric number="1" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>年</text>
+        </lyric>
+        <lyric number="2" name="verse" relative-x="8.75">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="10">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev60n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="1" name="verse" relative-x="-2.5" relative-y="-1.25">
+          <syllabic>single</syllabic>
+          <text>年</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev61n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>倍</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev62n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev63n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>相</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev64n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev65n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev66n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>憐</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev67">
+        <rest />
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <measure number="8" id="P1.m8">
+      <note id="ev68n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>只</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev69n1">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <beam number="3">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="6.25">
+          <syllabic>single</syllabic>
+          <text>是</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev70n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <beam number="3">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev71n1">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="1" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>蟬</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev72n1">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <lyric number="1" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text>更</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">5</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev73n1">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>16</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>換</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev74">
+        <rest />
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <measure number="9" id="P1.m9">
+      <print new-system="yes" />
+      <note id="ev75n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
+        <lyric number="1" name="verse" relative-x="3.75">
+          <syllabic>single</syllabic>
+          <text>人</text>
+        </lyric>
+        <lyric number="2" name="verse" relative-x="12.5">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="13.75">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev76n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>還</text>
+        </lyric>
+        <lyric number="2" name="verse" relative-x="10">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="12.5">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev77n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev78n1">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse" relative-x="1.25">
+          <syllabic>single</syllabic>
+          <text>在</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">2</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev79n1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">3</text>
+        </lyric>
+        <lyric number="3" name="verse" relative-x="-1.25">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev80n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev81n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev82n1">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1" name="verse" relative-x="6.25">
+          <syllabic>single</syllabic>
+          <text>世</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">6</text>
+        </lyric>
+      </note>
+      <note id="ev83n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations>
+          <tied type="start" />
+          <slur type="start" number="1" orientation="over" />
+          <slur type="start" number="2" orientation="over" />
+        </notations>
+        <lyric number="1" name="verse">
+          <syllabic>single</syllabic>
+          <text>間</text>
+        </lyric>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="10" id="P1.m10">
+      <note id="ev84n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop" />
+        <tie type="start" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations>
+          <tied type="stop" />
+          <tied type="start" />
+          <slur type="stop" number="1" />
+          <slur type="start" number="1" orientation="over" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev85n1">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <notations>
+          <tied type="stop" />
+          <slur type="stop" number="2" />
+          <slur type="stop" number="1" />
+        </notations>
+        <lyric number="2" name="verse">
+          <syllabic>single</syllabic>
+          <text font-family="Times New Roman, text" font-style="normal" font-size="11.95833333" font-weight="bold">1</text>
+        </lyric>
+        <lyric number="3" name="verse">
+          <syllabic>single</syllabic>
+          <text>.</text>
+        </lyric>
+      </note>
+      <note id="ev86">
+        <rest />
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note id="ev87">
+        <rest />
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note id="ev88">
+        <rest />
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+</score-partwise>
